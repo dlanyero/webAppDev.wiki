@@ -4,3 +4,4 @@
 Topic | Reading | Practice
 ------|----------|--------- 
 [HTML]()
+[HTTP]()| |
