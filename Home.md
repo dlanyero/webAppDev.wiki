@@ -4,4 +4,4 @@
 Topic | Reading | Practice
 ------|----------|--------- 
 [HTML Basics](https://github.com/dlanyero/webAppDev/blob/master/Wiki/htmlAndHttp/htmlBasics/HTMLBasics.md)
-[HTTP]()| |
+[HTTP](https://github.com/dlanyero/webAppDev/blob/master/Wiki/htmlAndHttp/httpProtocol/theHTTPProtocol.md)| |
