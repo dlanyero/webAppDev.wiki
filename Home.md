@@ -1,5 +1,6 @@
 ###Study Guide 
 ---------------
 
-Topic | Reading | Practice 
+Topic | Reading | Practice
+------|----------|--------- 
 [HTML]()
