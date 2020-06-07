@@ -1,4 +1,4 @@
-###Study Guide 
+# Study Guide 
 ---------------
 
 Topic | Reading | Practice
