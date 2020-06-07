@@ -3,5 +3,5 @@
 
 Topic | Reading | Practice
 ------|----------|--------- 
-[HTML Basics](webAppDev/blob/master/Wiki/htmlAndHttp/htmlBasics/HTMLBasics.md)
+[HTML Basics](https://github.com/dlanyero/webAppDev/blob/master/Wiki/htmlAndHttp/htmlBasics/HTMLBasics.md)
 [HTTP]()| |
