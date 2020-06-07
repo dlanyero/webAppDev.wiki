@@ -3,5 +3,5 @@
 
 Topic | Reading | Practice
 ------|----------|--------- 
-[[HTML Basics]]
+[HTML Basics](HTMLBasics.md)
 [HTTP]()| |
