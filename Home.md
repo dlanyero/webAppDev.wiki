@@ -8,3 +8,4 @@ Topic | Reading | Practice
 [Meet javascript](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScript.pdf) |[EJ](https://eloquentjavascript.net/index.html) Ch. 1-3|
 [Node.js Intro](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsIntro.pdf)||
 [javaScript Functions and Objects](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScriptFunctionsandObjects.pdf) | [EJ](https://eloquentjavascript.net/index.html) Ch. 46|[Exercise 1](https://github.com/dlanyero/webAppDev/blob/master/Wiki/exercises/exercise1/excercise1.md)
+[JavaScript Classes](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScriptClasses.pdf)||
