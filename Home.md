@@ -10,4 +10,4 @@ Topic | Reading | Practice
 [javaScript Functions and Objects](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScriptFunctionsandObjects.pdf) | [EJ](https://eloquentjavascript.net/index.html) Ch. 46|[Exercise 1](https://github.com/dlanyero/webAppDev/blob/master/Wiki/exercises/exercise1/excercise1.md)
 [JavaScript Classes](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScriptClasses.pdf)||
 [Node.js Modules](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsModules.pdf)||
-[Node.js Execution Model](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsExecutionModel.pdf)|[PNJS](https://link-springer-com.ezproxy.bju.net/book/10.1007%2F978-1-4302-5861-2) Ch. 2 to p.25, Ch.3 to p.33|[Lab]()
+[Node.js Execution Model](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsExecutionModel.pdf)|[PNJS](https://link-springer-com.ezproxy.bju.net/book/10.1007%2F978-1-4302-5861-2) Ch. 2 to p.25, Ch.3 to p.33|[Lab 1]()
