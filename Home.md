@@ -11,3 +11,4 @@ Topic | Reading | Practice
 [JavaScript Classes](https://github.com/dlanyero/webAppDev/blob/master/Wiki/javascript/JavaScriptClasses.pdf)||
 [Node.js Modules](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsModules.pdf)||
 [Node.js Execution Model](https://github.com/dlanyero/webAppDev/blob/master/Wiki/nodeJs/NodejsExecutionModel.pdf)|[PNJS](https://link-springer-com.ezproxy.bju.net/book/10.1007%2F978-1-4302-5861-2) Ch. 2 to p.25, Ch.3 to p.33|[Lab 1](https://github.com/dlanyero/webAppDev/blob/master/Wiki/labs/lab1/Lab%201_%20Node.jsOrientation.md)
+[Consuming Web Services]()|[PNJS](https://link-springer-com.ezproxy.bju.net/book/10.1007%2F978-1-4302-5861-2) Ch.7, Ch.11 pp. 178-183|
